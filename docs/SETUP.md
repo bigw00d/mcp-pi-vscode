@@ -827,6 +827,13 @@ code --install-extension ms-vscode-remote.remote-ssh
 - push の前に `git status` で、`secrets.env`・`config.env`・`state/` が含まれていないことを確認する
 - `requirements.txt` が更新されたときは、pull のあとに `.venv/bin/pip install -r requirements.txt` を実行してから再起動する
 - `deploy/` のテンプレートが更新されたときは、4-2 や 8章のコマンドで作り直す
+- `config.env.example` に新しい設定が増えたときは、自分の `config.env` にも同じ行を追加する（`config.env` は git で管理していないので、pull しても更新されない）。差分は次のコマンドで確認できる
+
+  ```bash
+  cd ~/mcp-server && diff <(grep -o '^[A-Z_]*=' config.env.example | sort) <(grep -o '^[A-Z_]*=' config.env | sort)
+  ```
+
+  → 何も表示されなければ、設定の項目はそろっている
 - Claude Code の使用量（5時間の枠と7日間の枠）はパネル上部に表示される
 
 ---
@@ -923,7 +930,26 @@ ssh mcp-pi "sed -i '/mcp-pi-pc2$/d' ~/.ssh/authorized_keys && cat ~/.ssh/authori
 ### 13-12. ツールでエラーになっても理由が表示されない
 - 共有フォルダ外のパスなどを拒否したときは「Error executing tool …」とだけ表示される（SDK の仕様。安全上は好都合）。理由は `journalctl -u mcp-pi -f` で確認する
 
-### 13-13. `git push` でパスフレーズを毎回聞かれる
+### 13-13. サーバーが起動しない（`MCP_PUBLIC_URL is not set` など）
+- `server.py` は、設定が足りないときは理由を表示して起動しない。理由は次のコマンドで確認する
+
+  ```bash
+  journalctl -u mcp-pi -n 20 --no-pager
+  ```
+
+- `MCP_PUBLIC_URL is not set`：`config.env` がない、または読み込まれていない
+  - 手動で起動するときは `set -a && . ./config.env && set +a` を先に実行しているか確認する（6-4）
+  - systemd では、サービスファイルに `EnvironmentFile=` の行があるか確認する
+
+    ```bash
+    grep -n EnvironmentFile /etc/systemd/system/mcp-pi.service
+    ```
+
+- `MCP_PUBLIC_URL must look like ...`：URL の末尾に `/mcp` を付けている、または `https://` で始まっていない（6-2 を参照して直す）
+- `Shared folder not found`：`MCP_SHARED_DIR` のフォルダがない（4-1 の `mkdir -p ~/shared` を実行する）
+- 直したら `sudo systemctl restart mcp-pi` で再起動する
+
+### 13-14. `git push` でパスフレーズを毎回聞かれる
 - GitHub 用の鍵にパスフレーズを付けているため（正常）。push は自分でターミナルから実行する
 
 ---
