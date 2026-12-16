@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="1100" height="680" fill="#ffffff"/>
+<rect x="40" y="30" width="280" height="90" rx="10" fill="#fbeee6" stroke="#d97757" stroke-width="1.5"/>
+<text x="180.0" y="70.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Claude アプリ</text>
+<text x="180.0" y="96.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">デスクトップ / スマートフォン</text>
+<rect x="410" y="30" width="280" height="90" rx="10" fill="#f3f4f6" stroke="#8c959f" stroke-width="1.5"/>
+<text x="550.0" y="70.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Anthropic のクラウド</text>
+<text x="550.0" y="96.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">カスタムコネクタ</text>
+<rect x="780" y="30" width="280" height="90" rx="10" fill="#efeafd" stroke="#8b6fd6" stroke-width="1.5"/>
+<text x="920.0" y="70.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Tailscale Funnel</text>
+<text x="920.0" y="96.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">https://mcp-pi.&lt;tailnet&gt;.ts.net/mcp</text>
+<line x1="320" y1="75" x2="410" y2="75" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="365.0" y="66" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">会話</text>
+<line x1="690" y1="75" x2="780" y2="75" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="735.0" y="66" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">HTTPS</text>
+<rect x="20" y="170" width="1060" height="240" rx="14" fill="#eef7ee" stroke="#4f9a5a" stroke-width="2"/>
+<text x="40" y="200" font-family="Noto Sans CJK JP" font-size="17" font-weight="bold" fill="#2f6b38" text-anchor="start">Raspberry Pi 4B（mcp-pi）</text>
+<rect x="40" y="225" width="280" height="150" rx="10" fill="#ffffff" stroke="#4f9a5a" stroke-width="1.5"/>
+<text x="180.0" y="284.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Claude Code</text>
+<text x="180.0" y="310.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">VS Code Server 上で動作</text>
+<text x="180.0" y="332.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">~/mcp-server を編集・実行</text>
+<rect x="410" y="225" width="280" height="150" rx="10" fill="#ffffff" stroke="#4f9a5a" stroke-width="1.5"/>
+<text x="550.0" y="284.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">共有フォルダ</text>
+<text x="550.0" y="310.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">~/shared</text>
+<text x="550.0" y="332.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">Samba で Windows と共有</text>
+<rect x="780" y="225" width="280" height="150" rx="10" fill="#ffffff" stroke="#4f9a5a" stroke-width="1.5"/>
+<text x="920.0" y="273.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">MCP サーバー</text>
+<text x="920.0" y="299.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">Python / MCP SDK v2</text>
+<text x="920.0" y="321.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">OAuth 認証・127.0.0.1:8000</text>
+<text x="920.0" y="343.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">ソース：~/mcp-server</text>
+<line x1="920.0" y1="120" x2="920.0" y2="225" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="930.0" y="160" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">中継</text>
+<line x1="780" y1="300" x2="690" y2="300" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="735.0" y="290" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">読み取り</text>
+<rect x="20" y="470" width="690" height="190" rx="14" fill="#eaf2fb" stroke="#4a7fc1" stroke-width="2"/>
+<text x="40" y="500" font-family="Noto Sans CJK JP" font-size="17" font-weight="bold" fill="#2a5a96" text-anchor="start">Windows PC</text>
+<rect x="40" y="520" width="280" height="120" rx="10" fill="#ffffff" stroke="#4a7fc1" stroke-width="1.5"/>
+<text x="180.0" y="575.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">VS Code</text>
+<text x="180.0" y="601.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">Remote - SSH 拡張</text>
+<rect x="410" y="520" width="280" height="120" rx="10" fill="#ffffff" stroke="#4a7fc1" stroke-width="1.5"/>
+<text x="550.0" y="575.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">エクスプローラー</text>
+<text x="550.0" y="601.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">S: ドライブ</text>
+<line x1="180.0" y1="520" x2="180.0" y2="375" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="190.0" y="445" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">SSH（鍵認証）</text>
+<line x1="550.0" y1="520" x2="550.0" y2="375" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="560.0" y="445" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">SMB（LAN 内）</text>
+<rect x="780" y="520" width="280" height="120" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="920.0" y="575.0" font-family="Noto Sans CJK JP" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">GitHub</text>
+<text x="920.0" y="601.0" font-family="Noto Sans CJK JP" font-size="14" font-weight="normal" fill="#424a53" text-anchor="middle">ソースの正本・バックアップ</text>
+<line x1="920.0" y1="375" x2="920.0" y2="520" stroke="#57606a" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="930.0" y="445" font-family="Noto Sans CJK JP" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">git push / pull</text>
+</svg>
