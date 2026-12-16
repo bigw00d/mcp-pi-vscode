@@ -8,6 +8,8 @@
 
 ### 0-1. 構成
 
+![構成図](images/architecture.png)
+
 ```
 [Claude アプリ（デスクトップ / スマートフォン）]
         │ 会話

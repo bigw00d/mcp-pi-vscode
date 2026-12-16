@@ -12,11 +12,7 @@ Claude が mcp-pi のツールでファイルを読み、要約を返します�
 
 ## 構成
 
-```
-Claude アプリ ── Anthropic のクラウド ── Tailscale Funnel ── Raspberry Pi 4B（MCP サーバー）
-                                                                  ▲
-                                      Windows PC（VS Code Remote - SSH ＋ Claude Code）
-```
+![構成図](docs/images/architecture.png)
 
 ## 主な機能
 
