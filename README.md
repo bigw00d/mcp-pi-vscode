@@ -1,8 +1,14 @@
 # mcp-pi-vscode
 
-Raspberry Pi 4B で動く、OAuth 認証付きの自作 MCP サーバー（mcp-pi）と、その開発環境一式です。
-Claude アプリのカスタムコネクタから、Tailscale Funnel 経由でラズパイのツールを呼び出せます。
-開発は Windows PC の VS Code（Remote - SSH）からラズパイに接続し、Claude Code 拡張をラズパイ上で動かして行います。
+Claude アプリから、ラズパイのツールを呼び出せる自作 MCP サーバーと、その開発環境です。
+
+## 使用例
+
+Windows からラズパイの共有フォルダ（`S:`）に `memo.txt` を置き、Claude のチャットで次のように頼みます。
+
+> mcp-pi の共有フォルダにある memo.txt を要約して
+
+Claude が mcp-pi のツールでファイルを読み、要約を返します。スマートフォンの Claude アプリからも使えます。
 
 ## 構成
 
