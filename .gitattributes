@@ -1,0 +1,4 @@
+# ラズパイ（Linux）で実行するので、どの OS で取得しても改行コードは LF に統一する
+* text=auto eol=lf
+*.png binary
+*.jpg binary

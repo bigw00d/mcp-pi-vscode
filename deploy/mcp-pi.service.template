@@ -1,0 +1,30 @@
+# /etc/systemd/system/mcp-pi.service のひな形
+# 作り方：sed -e "s#__USER__#$USER#g" deploy/mcp-pi.service.template | sudo tee /etc/systemd/system/mcp-pi.service > /dev/null
+[Unit]
+Description=mcp-pi MCP server
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+User=__USER__
+Group=__USER__
+WorkingDirectory=/home/__USER__/mcp-server
+EnvironmentFile=/home/__USER__/mcp-server/config.env
+ExecStart=/home/__USER__/mcp-server/.venv/bin/python server.py
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/__USER__/mcp-server/state
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target
